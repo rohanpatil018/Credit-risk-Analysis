@@ -137,7 +137,7 @@ pip install pandas numpy scikit-learn
 
 ## 👨‍💻 Author
 
-**Sairanjan Choudhury**
+**Rohan Patil**
 AI & ML Engineering Student
 
 ---
